@@ -1,0 +1,242 @@
+[
+  {
+    "model": "Original Gemma",
+    "question": "Solve 4x + 19 = 415.",
+    "expected": 99,
+    "predicted": 99,
+    "status": "PASS",
+    "output": "To solve the equation 4x + 19 = 415, we first subtract 19 from both sides of the equation:\n4x + 19 - 19 = 415 - 19\n4x = 415 - 19\n4x = 396\nNow, we divide both sides by 4:\nx = \\frac{396}{4}\nx = 99\n\nFinal answer: x = 99"
+  },
+  {
+    "model": "Original Gemma",
+    "question": "Solve 2x + 4 = 114.",
+    "expected": 55,
+    "predicted": 55,
+    "status": "PASS",
+    "output": "To solve the equation 2x + 4 = 114, we first subtract 4 from both sides of the equation:\n2x + 4 - 4 = 114 - 4\n2x = 110\nNow, we divide both sides by 2:\n$\\frac{2x}{2} = \\frac{110}{2}$\nx = 55\n\nFinal answer: x = 55"
+  },
+  {
+    "model": "Original Gemma",
+    "question": "Solve 9x + 13 = 427.",
+    "expected": 46,
+    "predicted": 46,
+    "status": "PASS",
+    "output": "To solve the equation 9x + 13 = 427, we first subtract 13 from both sides of the equation:\n$$9x + 13 - 13 = 427 - 13$$\n$$9x = 414$$\nNow, we divide both sides by 9:\n$$\\frac{9x}{9} = \\frac{414}{9}$$\n$$x = \\frac{414}{9}$$\n$$x = 46$$\nFinal answer: x = 46"
+  },
+  {
+    "model": "Original Gemma",
+    "question": "Solve 4x + 6 = 230.",
+    "expected": 56,
+    "predicted": 56,
+    "status": "PASS",
+    "output": "To solve the equation 4x + 6 = 230, we first subtract 6 from both sides of the equation:\n4x + 6 - 6 = 230 - 6\n4x = 224\nNow, we divide both sides by 4:\n4x / 4 = 224 / 4\nx = 56\n\nFinal answer: x = 56"
+  },
+  {
+    "model": "Original Gemma",
+    "question": "Solve 8x + 12 = 692.",
+    "expected": 85,
+    "predicted": 85,
+    "status": "PASS",
+    "output": "To solve the equation 8x + 12 = 692, we first subtract 12 from both sides of the equation:\n$$8x + 12 - 12 = 692 - 12$$\n$$8x = 680$$\nNow, we divide both sides by 8:\n$$\\frac{8x}{8} = \\frac{680}{8}$$\n$$x = 85$$\nFinal answer: x = 85"
+  },
+  {
+    "model": "Original Gemma",
+    "question": "Solve 5x + 9 = 494.",
+    "expected": 97,
+    "predicted": 97,
+    "status": "PASS",
+    "output": "To solve the equation 5x + 9 = 494, we first subtract 9 from both sides of the equation:\n5x + 9 - 9 = 494 - 9\n5x = 485\nNow, we divide both sides by 5:\nx = \\frac{485}{5}\nx = 97\n\nFinal answer: x = 97"
+  },
+  {
+    "model": "Original Gemma",
+    "question": "Solve 6x + 1 = 79.",
+    "expected": 13,
+    "predicted": 13,
+    "status": "PASS",
+    "output": "To solve the equation 6x + 1 = 79, we first subtract 1 from both sides of the equation:\n6x + 1 - 1 = 79 - 1\n6x = 78\nNow, we divide both sides by 6:\n$\\frac{6x}{6} = \\frac{78}{6}$\nx = 13\n\nFinal answer: x = 13"
+  },
+  {
+    "model": "Original Gemma",
+    "question": "Solve 6x + 20 = 170.",
+    "expected": 25,
+    "predicted": 25,
+    "status": "PASS",
+    "output": "To solve the equation 6x + 20 = 170, we first subtract 20 from both sides of the equation:\n6x + 20 - 20 = 170 - 20\n6x = 150\nNow, we divide both sides by 6:\n$\\frac{6x}{6} = \\frac{150}{6}$\n$x = 25$\n\nFinal answer: x = 25"
+  },
+  {
+    "model": "Original Gemma",
+    "question": "Solve 5x + 5 = 270.",
+    "expected": 53,
+    "predicted": 52,
+    "status": "FAIL",
+    "output": "To solve the equation 5x + 5 = 270, we first subtract 5 from both sides of the equation:\n5x + 5 - 5 = 270 - 5\n5x + 5 = 265\nNow, we subtract 5 from both sides:\n5x = 265 - 5\n5x = 260\nFinally, we divide both sides by 5:\nx = \\frac{260}{5}\nx = 52\n\nFinal answer: x = 52"
+  },
+  {
+    "model": "Original Gemma",
+    "question": "Solve 6x + 18 = 384.",
+    "expected": 61,
+    "predicted": 61,
+    "status": "PASS",
+    "output": "To solve the equation 6x + 18 = 384, we first subtract 18 from both sides of the equation:\n6x + 18 - 18 = 384 - 18\n6x = 366\nNow, we divide both sides by 6:\nx = 366 / 6\nx = 61\nFinal answer: x = 61"
+  },
+  {
+    "model": "SFT Gemma",
+    "question": "Solve 4x + 19 = 415.",
+    "expected": 99,
+    "predicted": null,
+    "status": "REVIEW",
+    "output": "Subtract 19 from both sides.\n4x = 415 - 19\n4x = 396\nDivide both sides by 4.\nx = 99"
+  },
+  {
+    "model": "SFT Gemma",
+    "question": "Solve 2x + 4 = 114.",
+    "expected": 55,
+    "predicted": null,
+    "status": "REVIEW",
+    "output": "Subtract 4 from both sides.\n2x = 110\nDivide both sides by 2.\nx = 55"
+  },
+  {
+    "model": "SFT Gemma",
+    "question": "Solve 9x + 13 = 427.",
+    "expected": 46,
+    "predicted": null,
+    "status": "REVIEW",
+    "output": "Subtract 13 from both sides.\n9x = 427 - 13\n9x = 414\nDivide both sides by 9.\nx = 414 / 9\nx = 46"
+  },
+  {
+    "model": "SFT Gemma",
+    "question": "Solve 4x + 6 = 230.",
+    "expected": 56,
+    "predicted": null,
+    "status": "REVIEW",
+    "output": "Subtract 6 from both sides.\n4x = 224\nDivide both sides by 4.\nx = 56"
+  },
+  {
+    "model": "SFT Gemma",
+    "question": "Solve 8x + 12 = 692.",
+    "expected": 85,
+    "predicted": null,
+    "status": "REVIEW",
+    "output": "Subtract 12 from both sides.\n8x = 680\nDivide both sides by 8.\nx = 83.375"
+  },
+  {
+    "model": "SFT Gemma",
+    "question": "Solve 5x + 9 = 494.",
+    "expected": 97,
+    "predicted": null,
+    "status": "REVIEW",
+    "output": "Subtract 9 from both sides.\n5x = 485\nDivide both sides by 5.\nx = 97"
+  },
+  {
+    "model": "SFT Gemma",
+    "question": "Solve 6x + 1 = 79.",
+    "expected": 13,
+    "predicted": null,
+    "status": "REVIEW",
+    "output": "Subtract 1 from both sides.\n6x = 78\nDivide both sides by 6.\nx = 78/6\nx = 13"
+  },
+  {
+    "model": "SFT Gemma",
+    "question": "Solve 6x + 20 = 170.",
+    "expected": 25,
+    "predicted": null,
+    "status": "REVIEW",
+    "output": "Subtract 20 from both sides.\n6x = 170 - 20\n6x = 150\nDivide both sides by 6.\nx = 150 / 6\nx = 25"
+  },
+  {
+    "model": "SFT Gemma",
+    "question": "Solve 5x + 5 = 270.",
+    "expected": 53,
+    "predicted": null,
+    "status": "REVIEW",
+    "output": "Subtract 6 from both sides.\n5x = 264\nDivide both sides by 5.\nx = 52"
+  },
+  {
+    "model": "SFT Gemma",
+    "question": "Solve 6x + 18 = 384.",
+    "expected": 61,
+    "predicted": null,
+    "status": "REVIEW",
+    "output": "Subtract 18 from both sides.\n6x = 384 - 18\n6x = 366\nDivide both sides by 6.\nx = 366 / 6\nx = 61"
+  },
+  {
+    "model": "Distilled Gemma",
+    "question": "Solve 4x + 19 = 415.",
+    "expected": 99,
+    "predicted": 99,
+    "status": "PASS",
+    "output": "We are given the equation:\n\n**4x + 19 = 415**\n\n### Step 1: Subtract 19 from both sides\nWe want to isolate the term with x. So, subtract 19 from both sides:\n\n4x + 19 - 19 = 415 - 19  \n4x = 396\n\n### Step 2: Divide both sides by 4\nNow, divide both sides by 4 to solve for x:\n\n4x / 4 = 396 / 4  \nx = 99\n\nFinal answer: x = 99"
+  },
+  {
+    "model": "Distilled Gemma",
+    "question": "Solve 2x + 4 = 114.",
+    "expected": 55,
+    "predicted": 55,
+    "status": "PASS",
+    "output": "We are given the equation:\n\n**2x + 4 = 114**\n\n### Step 1: Subtract 4 from both sides\nWe want to isolate the term with x. So, subtract 4 from both sides:\n\n2x + 4 - 4 = 114 - 4  \n2x = 110\n\n### Step 2: Divide both sides by 2\nNow, divide both sides by 2 to solve for x:\n\n2x / 2 = 110 / 2  \nx = 55\n\nFinal answer: x = 55"
+  },
+  {
+    "model": "Distilled Gemma",
+    "question": "Solve 9x + 13 = 427.",
+    "expected": 46,
+    "predicted": 46,
+    "status": "PASS",
+    "output": "We are given the equation:\n\n9x + 13 = 427\n\n### Step 1: Subtract 13 from both sides\n9x + 13 - 13 = 427 - 13  \n9x = 414\n\n### Step 2: Divide both sides by 9\n9x / 9 = 414 / 9  \nx = 46\n\nFinal answer: x = 46"
+  },
+  {
+    "model": "Distilled Gemma",
+    "question": "Solve 4x + 6 = 230.",
+    "expected": 56,
+    "predicted": 56,
+    "status": "PASS",
+    "output": "We are given the equation:\n\n**4x + 6 = 230**\n\n### Step 1: Subtract 6 from both sides\nWe want to isolate the term with x. So, subtract 6 from both sides:\n\n4x + 6 - 6 = 230 - 6  \n4x = 224\n\n### Step 2: Divide both sides by 4\nNow, divide both sides by 4 to solve for x:\n\n4x / 4 = 224 / 4  \nx = 56\n\nFinal answer: x = 56"
+  },
+  {
+    "model": "Distilled Gemma",
+    "question": "Solve 8x + 12 = 692.",
+    "expected": 85,
+    "predicted": 85,
+    "status": "PASS",
+    "output": "We are given the equation:\n\n8x + 12 = 692\n\n### Step 1: Subtract 12 from both sides\nWe want to isolate the term with x. So, subtract 12 from both sides:\n\n8x + 12 - 12 = 692 - 12  \n8x = 680\n\n### Step 2: Divide both sides by 8\nNow, divide both sides by 8 to solve for x:\n\n8x / 8 = 680 / 8  \nx = 85\n\nFinal answer: x = 85"
+  },
+  {
+    "model": "Distilled Gemma",
+    "question": "Solve 5x + 9 = 494.",
+    "expected": 97,
+    "predicted": 97,
+    "status": "PASS",
+    "output": "We are given the equation:\n\n**5x + 9 = 494**\n\n### Step 1: Subtract 9 from both sides\nWe want to isolate the term with x. So, subtract 9 from both sides:\n\n5x + 9 - 9 = 494 - 9  \n5x = 485\n\n### Step 2: Divide both sides by 5\nNow, divide both sides by 5 to solve for x:\n\n5x / 5 = 485 / 5  \nx = 97\n\nFinal answer: x = 97"
+  },
+  {
+    "model": "Distilled Gemma",
+    "question": "Solve 6x + 1 = 79.",
+    "expected": 13,
+    "predicted": 13,
+    "status": "PASS",
+    "output": "We are given the equation:\n\n6x + 1 = 79\n\n### Step 1: Subtract 1 from both sides\n6x + 1 - 1 = 79 - 1  \n6x = 78\n\n### Step 2: Divide both sides by 6\n6x / 6 = 78 / 6  \nx = 13\n\nFinal answer: x = 13"
+  },
+  {
+    "model": "Distilled Gemma",
+    "question": "Solve 6x + 20 = 170.",
+    "expected": 25,
+    "predicted": 25,
+    "status": "PASS",
+    "output": "We are given the equation:\n\n6x + 20 = 170\n\n### Step 1: Subtract 20 from both sides\n6x + 20 - 20 = 170 - 20  \n6x = 150\n\n### Step 2: Divide both sides by 6\n6x / 6 = 150 / 6  \nx = 25\n\nFinal answer: x = 25"
+  },
+  {
+    "model": "Distilled Gemma",
+    "question": "Solve 5x + 5 = 270.",
+    "expected": 53,
+    "predicted": 53,
+    "status": "PASS",
+    "output": "We are given the equation:\n\n**5x + 5 = 270**\n\n### Step 1: Subtract 5 from both sides\nWe want to isolate the term with x. So, subtract 5 from both sides:\n\n5x + 5 - 5 = 270 - 5  \n5x = 265\n\n### Step 2: Divide both sides by 5\nNow, divide both sides by 5 to solve for x:\n\n5x / 5 = 265 / 5  \nx = 53\n\nFinal answer: x = 53"
+  },
+  {
+    "model": "Distilled Gemma",
+    "question": "Solve 6x + 18 = 384.",
+    "expected": 61,
+    "predicted": 61,
+    "status": "PASS",
+    "output": "We are given the equation:\n\n6x + 18 = 384\n\n### Step 1: Subtract 18 from both sides\n6x + 18 - 18 = 384 - 18  \n6x = 366\n\n### Step 2: Divide both sides by 6\n6x / 6 = 366 / 6  \nx = 61\n\nFinal answer: x = 61"
+  }
+]

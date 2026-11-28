@@ -1,0 +1,10 @@
+{"messages": [{"role": "user", "content": "Solve 4x + 14 = 70."}, {"role": "assistant", "content": "Subtract 14 from both sides.\n4x = 56\nDivide both sides by 4.\nx = 14"}]}
+{"messages": [{"role": "user", "content": "Solve 3x + 7 = 139."}, {"role": "assistant", "content": "Subtract 7 from both sides.\n3x = 132\nDivide both sides by 3.\nx = 44"}]}
+{"messages": [{"role": "user", "content": "Solve 8x + 12 = 428."}, {"role": "assistant", "content": "Subtract 12 from both sides.\n8x = 416\nDivide both sides by 8.\nx = 52"}]}
+{"messages": [{"role": "user", "content": "Solve 5x + 8 = 48."}, {"role": "assistant", "content": "Subtract 8 from both sides.\n5x = 40\nDivide both sides by 5.\nx = 8"}]}
+{"messages": [{"role": "user", "content": "Solve 3x + 17 = 305."}, {"role": "assistant", "content": "Subtract 17 from both sides.\n3x = 288\nDivide both sides by 3.\nx = 96"}]}
+{"messages": [{"role": "user", "content": "Solve 8x + 7 = 671."}, {"role": "assistant", "content": "Subtract 7 from both sides.\n8x = 664\nDivide both sides by 8.\nx = 83"}]}
+{"messages": [{"role": "user", "content": "Solve 5x + 10 = 430."}, {"role": "assistant", "content": "Subtract 10 from both sides.\n5x = 420\nDivide both sides by 5.\nx = 84"}]}
+{"messages": [{"role": "user", "content": "Solve 9x + 4 = 787."}, {"role": "assistant", "content": "Subtract 4 from both sides.\n9x = 783\nDivide both sides by 9.\nx = 87"}]}
+{"messages": [{"role": "user", "content": "Solve 2x + 3 = 17."}, {"role": "assistant", "content": "Subtract 3 from both sides.\n2x = 14\nDivide both sides by 2.\nx = 7"}]}
+{"messages": [{"role": "user", "content": "Solve 9x + 17 = 557."}, {"role": "assistant", "content": "Subtract 17 from both sides.\n9x = 540\nDivide both sides by 9.\nx = 60"}]}
